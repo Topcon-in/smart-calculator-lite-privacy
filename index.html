@@ -82,87 +82,79 @@
   <main class="container">
     <h1>Privacy Policy — Smart Calculator Lite</h1>
     <div class="meta">
-  <p><strong>Effective Date:</strong> December 31, 2026</p>
-  <p><strong>Last Updated:</strong> December 31, 2026</p>
-  <p><strong>App Name:</strong> Smart Calculator Lite</p>
-  <p><strong>Package ID:</strong> <code>com.example.smartcalculatorlite</code></p>
-  <p><strong>Support Email:</strong> <a href="mailto:darkscanes@gmail.com">darkscanes@gmail.com</a></p>
-</div>
-
-    <div class="notice">
-      Core calculations and local privacy/vault controls are designed to work on your device without selling personal data to data brokers.
+      <p><strong>Effective Date:</strong> December 31, 2026</p>
+      <p><strong>Last Updated:</strong> December 31, 2026</p>
+      <p><strong>App Name:</strong> Smart Calculator Lite</p>
+      <p><strong>Package ID:</strong> <code>com.example.smartcalculatorlite</code></p>
+      <p><strong>Support Email:</strong> <a href="mailto:darkscanes@gmail.com">darkscanes@gmail.com</a></p>
     </div>
 
-    <h2>Step 1: What This App Does</h2>
+    <div class="notice">
+      Smart Calculator Lite declares no runtime permissions in its manifest, disables automatic app backup (<code>allowBackup=false</code>), and does not sell user data.
+    </div>
+
+    <h2>1. Overview</h2>
     <p>
-      Smart Calculator Lite is an Android utility app offering calculation tools and optional local privacy/vault features.
-      Our goal is to keep everyday calculations fast while keeping user control over device data.
+      Smart Calculator Lite is an Android utility app for everyday calculations and optional local privacy features.
+      Core operations run locally on the user's device without requiring an account or backend server.
     </p>
 
-    <h2>Step 2: Data We Handle</h2>
+    <h2>2. Data Handling</h2>
     <ol>
       <li>
         <strong>Calculations &amp; History</strong>
         <ul>
-          <li>Numbers, expressions, and calculation history are processed locally on your device.</li>
-          <li>We do not operate a remote backend server to harvest or sell your calculation history.</li>
+          <li>Inputs, expressions, and calculation history are processed locally on the device.</li>
+          <li>We do not operate a backend server to collect, profile, or sell calculation data.</li>
         </ul>
       </li>
       <li>
-        <strong>Vault / Private Files (When Enabled)</strong>
+        <strong>Local Vault / Protected Items</strong>
         <ul>
-          <li>Files locked, hidden, or organized in the vault are managed under Android storage rules and app settings.</li>
-          <li>Items stay local to your device unless you explicitly export, share, or back them up through another app or service.</li>
-          <li>We do not intentionally upload private vaulted files to our servers.</li>
+          <li>Any items organized or protected inside the app remain on the device unless explicitly shared or exported by the user.</li>
+          <li>We do not upload private vault files to external servers.</li>
         </ul>
       </li>
       <li>
-        <strong>Support Messages</strong>
+        <strong>Support Communications</strong>
         <ul>
-          <li>If you email us for help or bug reports, we only see the details you voluntarily send (such as device model, Android version, app version, and issue steps).</li>
+          <li>If you email us for support, we only receive the information you voluntarily provide (such as device model, Android version, app version, and issue notes).</li>
         </ul>
       </li>
     </ol>
 
-    <h2>Step 3: Permissions &amp; Why They Are Used</h2>
+    <h2>3. Permissions &amp; Manifest Components</h2>
     <ul>
-      <li><strong>Storage / Media Access (Scoped Storage / <code>FileProvider</code>):</strong> Used only when you explicitly import, view, lock, export, or share files.</li>
-      <li><strong>Lock / Biometric Controls (If Used):</strong> Handled locally through Android system APIs; raw biometric templates are never accessed or stored by us.</li>
-      <li><strong>Network Access:</strong> Used only for opening public links/documentation, optional update checks, or serving ads in builds where advertising is enabled.</li>
+      <li><strong>No Runtime Permissions:</strong> The app manifest does not declare <code>&lt;uses-permission&gt;</code> entries for internet, camera, contacts, location, or external storage.</li>
+      <li><strong>Local FileProvider:</strong> Uses an internal, non-exported <code>FileProvider</code> (<code>@xml/vault_paths</code>) strictly for scoped URI sharing when explicitly triggered by the user.</li>
     </ul>
 
-    <h2>Step 4: Ads, Analytics &amp; Third-Party SDKs</h2>
+    <h2>4. Ads, Analytics &amp; Third-Party SDKs</h2>
     <ul>
-      <li><strong>Current Build:</strong> Designed without behavioral ad profiling unless explicitly noted in the release build.</li>
-      <li>
-        <strong>Future Updates:</strong> If third-party ad networks (banner, interstitial, or rewarded) or crash/analytics SDKs are added later,
-        they may process limited technical signals (such as Advertising ID, approximate region, app version, and ad events) under their own policies.
-        We will update this policy and required disclosures before rolling out those changes.
-      </li>
+      <li><strong>Current Release:</strong> Does not include behavioral ad tracking or third-party analytics SDKs.</li>
+      <li><strong>Future Updates:</strong> If advertising, crash reporting, or analytics SDKs are added in a later release, this policy and any required store disclosures will be updated before rollout.</li>
     </ul>
 
-    <h2>Step 5: Sharing, Backups &amp; Retention</h2>
+    <h2>5. Backups, Retention &amp; Deletion</h2>
     <ul>
-      <li><strong>No Data Sale:</strong> We do not sell personal data or private vault files to data brokers.</li>
-      <li><strong>Stores &amp; Platforms:</strong> App stores (such as PhonePe Appstore) or direct release channels may collect their own store-level telemetry under their policies.</li>
-      <li><strong>Backups &amp; Deletion:</strong> Android backup behavior follows device settings and manifest rules (<code>allowBackup</code>). Clearing app data or uninstalling removes local app data that was not exported elsewhere.</li>
+      <li><strong>Backups Disabled:</strong> The manifest sets <code>android:allowBackup="false"</code>, so automatic cloud/device app data backups are disabled.</li>
+      <li><strong>No Data Sale:</strong> We do not sell personal data or local vault files to third parties or data brokers.</li>
+      <li><strong>Deletion:</strong> Clearing app storage/cache or uninstalling the app removes local app data stored in its sandbox.</li>
     </ul>
 
-    <h2>Step 6: Security &amp; Children's Privacy</h2>
+    <h2>6. Security &amp; Children's Privacy</h2>
     <ul>
-      <li><strong>Security:</strong> Uses standard Android sandboxing, scoped URI handling, and signed releases, though no device or storage method is 100% immune to risk.</li>
-      <li><strong>Children:</strong> Not directed at children below the applicable age of consent without parental involvement. Contact <a href="mailto:darkscanes@gmail.com">darkscanes@gmail.com</a> if a child shared personal info directly so we can address it.</li>
+      <li><strong>Security:</strong> Relies on Android app sandboxing and release signing; no device or storage environment can guarantee absolute security.</li>
+      <li><strong>Children's Privacy:</strong> Not directed at children below the applicable age of consent without parental involvement. If a child has sent personal details directly by email, contact <a href="mailto:darkscanes@gmail.com">darkscanes@gmail.com</a> for removal.</li>
     </ul>
 
-    <h2>Step 7: Your Controls &amp; Contact</h2>
-    <ul>
-      <li><strong>Manage Permissions:</strong> Go to <strong>Android Settings &rarr; Apps &rarr; Smart Calculator Lite &rarr; Permissions</strong>.</li>
-      <li><strong>Delete Local Data:</strong> Clear app storage/cache or uninstall the app.</li>
-      <li><strong>Contact:</strong> Email <a href="mailto:darkscanes@gmail.com">darkscanes@gmail.com</a>.</li>
-    </ul>
+    <h2>7. Contact</h2>
+    <p>
+      For privacy questions, policy verification, or support requests, email <a href="mailto:darkscanes@gmail.com">darkscanes@gmail.com</a>.
+    </p>
 
     <footer>
-      Smart Calculator Lite &bull; Privacy Documentation
+      Smart Calculator Lite &bull; Privacy Policy
     </footer>
   </main>
 </body>
