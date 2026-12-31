@@ -54,13 +54,11 @@
       padding-left: 22px;
     }
     li { margin-bottom: 6px; }
-    code {
-      background: #f3f4f6;
-      padding: 2px 6px;
-      border-radius: 5px;
-      font-size: 0.9em;
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+      font-weight: 500;
     }
-    a { color: var(--accent); }
     .notice {
       background: #f0fdfa;
       border-left: 4px solid var(--accent);
@@ -85,12 +83,15 @@
       <p><strong>Effective Date:</strong> December 31, 2026</p>
       <p><strong>Last Updated:</strong> December 31, 2026</p>
       <p><strong>App Name:</strong> Smart Calculator Lite</p>
-      <p><strong>Package ID:</strong> <code>com.example.smartcalculatorlite</code></p>
-      <p><strong>Support Email:</strong> <a href="mailto:darkscanes@gmail.com">darkscanes@gmail.com</a></p>
+      <p><strong>Package ID:</strong> Smart Calculator Lite</p>
+      <p>
+        <strong>Support Email:</strong>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=darkscanes@gmail.com" target="_blank" rel="noopener noreferrer">darkscanes@gmail.com</a>
+      </p>
     </div>
 
     <div class="notice">
-      Smart Calculator Lite declares no runtime permissions in its manifest, disables automatic backups, and does not sell user data.
+      Smart Calculator Lite does not ask for device permissions, disables automatic backups, and does not sell user data.
     </div>
 
     <h2>1. Overview</h2>
@@ -123,34 +124,35 @@
       </li>
     </ol>
 
-    <h2>3. Permissions &amp; Manifest Components</h2>
+    <h2>3. Permissions</h2>
     <ul>
-      <li><strong>No Runtime Permissions:</strong> The app manifest does not declare <code>&lt;uses-permission&gt;</code> entries for internet, camera, contacts, location, or external storage.</li>
-      <li><strong>Local FileProvider:</strong> Uses an internal, non-exported <code>FileProvider</code> (<code>@xml/vault_paths</code>) strictly for scoped URI sharing when explicitly triggered by the user.</li>
+      <li><strong>No Permissions Required:</strong> The app does not ask for access to your camera, contacts, location, files, or internet to work.</li>
+      <li><strong>Local Sharing Only:</strong> If you choose to share or export something from the app, it stays limited to what you select at that moment.</li>
     </ul>
 
     <h2>4. Ads, Analytics &amp; Third-Party SDKs</h2>
     <ul>
-      <li><strong>Current Release:</strong> Does not include behavioral ad tracking or third-party analytics SDKs.</li>
-      <li><strong>Future Updates:</strong> If advertising, crash reporting, or analytics SDKs are added in a later release, this policy and any required store disclosures will be updated before rollout.</li>
+      <li><strong>Current Release:</strong> Does not include behavioral ad tracking or third-party analytics tools.</li>
+      <li><strong>Future Updates:</strong> If advertising, crash reporting, or analytics tools are added in a later release, this policy and any required store disclosures will be updated before rollout.</li>
     </ul>
 
     <h2>5. Backups, Retention &amp; Deletion</h2>
     <ul>
       <li><strong>Backups Disabled:</strong> Automatic cloud and device backups for app data are disabled.</li>
       <li><strong>No Data Sale:</strong> We do not sell personal data or local vault files to third parties or data brokers.</li>
-      <li><strong>Deletion:</strong> Clearing app storage/cache or uninstalling the app removes local app data stored in its sandbox.</li>
+      <li><strong>Deletion:</strong> Clearing app storage or uninstalling the app removes local app data stored on the device.</li>
     </ul>
 
     <h2>6. Security &amp; Children's Privacy</h2>
     <ul>
-      <li><strong>Security:</strong> Relies on Android app sandboxing and release signing; no device or storage environment can guarantee absolute security.</li>
-      <li><strong>Children's Privacy:</strong> Not directed at children below the applicable age of consent without parental involvement. If a child has sent personal details directly by email, contact <a href="mailto:darkscanes@gmail.com">darkscanes@gmail.com</a> for removal.</li>
+      <li><strong>Security:</strong> Relies on standard Android app protection and signed releases; no device or storage method can guarantee absolute security.</li>
+      <li><strong>Children's Privacy:</strong> Not directed at children below the applicable age of consent without parental involvement. If a child has sent personal details directly by email, contact <a href="https://mail.google.com/mail/?view=cm&fs=1&to=darkscanes@gmail.com" target="_blank" rel="noopener noreferrer">darkscanes@gmail.com</a> for removal.</li>
     </ul>
 
     <h2>7. Contact</h2>
     <p>
-      For privacy questions, policy verification, or support requests, email <a href="mailto:darkscanes@gmail.com">darkscanes@gmail.com</a>.
+      For privacy questions, policy verification, or support requests, email
+      <a href="https://mail.google.com/mail/?view=cm&fs=1&to=darkscanes@gmail.com" target="_blank" rel="noopener noreferrer">darkscanes@gmail.com</a>.
     </p>
 
     <footer>
